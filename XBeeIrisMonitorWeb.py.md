@@ -1,4 +1,4 @@
-#! /usr/bin/python
+<#! /usr/bin/python
 # -*- coding: UTF-8 -*-
 
 from xbee import ZigBee 
@@ -379,4 +379,4 @@ print "After the while loop"
 # halt() must be called before closing the serial
 # port in order to ensure proper thread shutdown
 zb.halt()
-ser.close()
+ser.close()>
