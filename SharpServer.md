@@ -16,11 +16,18 @@ SharpStations will poll and write messages to queues.
      - GET - SharpStation, SharpUI
      - PUT - SharpStation, SharpUI
 
-    https://sharpserver/config/[deviceid]
+SharpStations will read configs from SharpServer.  An entire config can be read, or individual config elements.  SharpUI can read and write config elements.  
+
+    https://sharpserver/config/[deviceId]
+    https://sharpserver/config/[deviceId]/[configElement]
      - GET - SharpStation, SharpUI
      - POST - SharpStation
      - PUT - SharpStation 
 
-    https://sharpserver/config/[deviceid]/[configElement]
-     - GET - SharpStation only
-     - PUT - SharpUI only
+Registered devices can be enumerated.  
+
+    https://sharpserver/devices/
+    https://sharpserver/devices/[deviceClass]
+    https://sharpserver/devices/[premises]
+    https://sharpserver/devices/[premises]/[deviceClass]
+
