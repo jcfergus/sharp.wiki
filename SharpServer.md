@@ -6,6 +6,7 @@ Authentication - Certificate or Message-Based Authentication Keys
 
 SharpStations will poll and write messages to queues.
 'stream' can be added to any request to keep connection open and stream messages (and keepalives) across the HTTP connection.  
+
     https://sharpserver/messages/[deviceClass]
     https://sharpserver/messages/[deviceClass]/[messageClass]
     https://sharpserver/messages/[deviceId]
@@ -19,6 +20,7 @@ SharpStations will poll and write messages to queues.
      - GET - SharpStation, SharpUI
      - POST - SharpStation
      - PUT - SharpStation 
+
     https://sharpserver/config/[deviceid]/[configElement]
      - GET - SharpStation only
      - PUT - SharpUI only
