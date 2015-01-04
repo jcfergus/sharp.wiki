@@ -31,3 +31,7 @@ Registered devices can be enumerated.
     https://sharpserver/devices/[premises]
     https://sharpserver/devices/[premises]/[deviceClass]
 
+Authentication will be done with a key, which can be rolled by a sharpstation or sharpui at any time:
+
+    https://sharpserver/key/roll
+
